@@ -1,0 +1,48 @@
+# ========================
+# Python / Virtual Env
+# ========================
+.venv/
+venv/
+ENV/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ========================
+# YOLO / Ultralytics
+# ========================
+runs/
+wandb/
+*.pt
+*.onnx
+*.engine
+
+# ========================
+# Video / Data
+# ========================
+sample/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ========================
+# Logs / Temp
+# ========================
+*.log
+*.tmp
+
+# ========================
+# Notebook (kalau ada)
+# ========================
+.ipynb_checkpoints/
